@@ -6,7 +6,7 @@ SmartphoneBrainScanner2 is a framework for building cross-platform real-time EEG
 # [Get Started →](https://github.com/h0pbeat/smartphonebrainscanner2-core/wiki/Getting-Started)
 
 
-![[Images/brain_background.jpg]]
+[[Images/brain_background.jpg]]
 
 # Cross Platform
 SmartphoneBrainScanner2 is written in [Qt](http://qt.digia.com/), a C++ framework offering the power of the native development and unified support for multiple platforms. Plus the UI can be created in QML, high-level declarative UI framework. 
