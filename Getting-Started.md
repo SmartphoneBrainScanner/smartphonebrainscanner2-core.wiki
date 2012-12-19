@@ -4,6 +4,4 @@ SmartphoneBrainScanner2 is a project focused on creating cross-platform real-tim
 
 For a step-by-step tutorial of how to build SBS2 apps, check out the [[Tutorial]].
 
-For the code reference, check out current doxygen [http://smartphonebrainscanner2.googlecode.com/git/core/doc/html/index.html documentation]. 
-
-The project is rapidly evolving, always feel free to contact Arek and Carsten for technical questions. And check out the [https://groups.google.com/forum/#!forum/smartphonebrainscanner2-dev developer group].
+The project is rapidly evolving, check out the [developer group](https://groups.google.com/forum/#!forum/smartphonebrainscanner2-dev) for support.
