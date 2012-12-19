@@ -1,4 +1,4 @@
-## ![icon](http://code.google.com/p/smartphonebrainscanner2/logo?cct=1355323078) smartphonebrainscanner2
+## [[Images/logo.png]] smartphonebrainscanner2
 
 
 SmartphoneBrainScanner2 is a framework for building cross-platform real-time EEG applications. Originally developed at Technical University of Denmark for collecting and analyzing signals from Emotiv EPOC headset, its extensible architecture allows working with various EEG systems and multiple platforms.
