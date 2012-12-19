@@ -50,6 +50,6 @@ This work is supported in part by
 * H C Ørsted Foundation
 * [Nokia](http://www.nokia.com) (we thank Nokia for partly sponsoring hardware for the project) 
 
-![ack](http://web.smartphonebrainscanner2.googlecode.com/git/acknowledgement.png)
+[[Images/acknowledgement.png]]
 
 # [Contact →](https://github.com/h0pbeat/smartphonebrainscanner2-core/wiki/Contact)
