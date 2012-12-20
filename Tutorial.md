@@ -22,6 +22,8 @@ If your core and apps repositories are not on the same levels, modify the above 
 
 If the SBS2 files are added correctly, you should see an sbs2 subfolder in your project tree in Qt Creator.
 
+This include uses a dummy decryption library for Emotiv EPOC which outputs a random signal. To obtain and include the real binary decryptor, please see [[Emotiv-EPOC]] page. 
+
 ## Callback object
 
 The [[Architecture]] if SBS2 projects is build around callback object, receiving single EEG and metadata packet and dispatching it to data handlers.
