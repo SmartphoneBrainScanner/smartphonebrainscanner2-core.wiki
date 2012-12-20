@@ -30,50 +30,52 @@ This is written for Ubuntu, should work on any Linux flavor (within reason).
 
 * Download and unpack cross compiler, I'm using arm-2010q1-202-arm-none-linux-gnueabi-i686-pc-linux-gnu.tar.bz2 (see [wiki here](http://www.omappedia.com/wiki/Android:_Configuring_the_Host_PC#ARM_Cross_Compiler)).
 * Get the Android source:
-    git clone https://android.googlesource.com/kernel/tegra.git nexus7-kernel
+
+        git clone https://android.googlesource.com/kernel/tegra.git nexus7-kernel
+
  Switch to newest grouper (Nexus 7 paltform) branch, you can find the newest branch for grouper at https://android.googlesource.com/kernel/tegra.
 * Pull config.gz from /proc/ from the device, unzip. Copy config to nexus7-kernel/.config
 * Compile menuconfig using 
 
-    make ARCH=arm CROSS_COMPILE=/path/to/arm-2010q1/bin/arm-none-linux-gnueabi- menuconfig
+        make ARCH=arm CROSS_COMPILE=/path/to/arm-2010q1/bin/arm-none-linux-gnueabi- menuconfig
 
 * Configure kernel. Two things you will want to change are: 
 
-    General setup -> Local version 
-    change to name of your kernel so you can easily tell stock and your kernel apart. 
+        General setup -> Local version 
+        change to name of your kernel so you can easily tell stock and your kernel apart. 
 
  and 
 
-    Device Drivers -> HID Devices -> /dev/hidraw raw HID device support
-    set to Y (star)
+        Device Drivers -> HID Devices -> /dev/hidraw raw HID device support
+        set to Y (star)
 
  Save & exit.
 * Compile with 
 
-    make ARCH=arm CROSS_COMPILE=/home/arek/galaxy_note_kernel_build/arm-2010q1/bin/arm-none-linux-gnueabi-
+        make ARCH=arm CROSS_COMPILE=/home/arek/galaxy_note_kernel_build/arm-2010q1/bin/arm-none-linux-gnueabi-
 
 * If the compilation succeeds you will end up with arch/arm/boot/zImage which is the kernel binary. Now it must be packed into a proper boot.img
 * Download the proper image from https://developers.google.com/android/nexus/images. Unpack and enter the directory. 
 * Download boot.img-tools from http://forum.xda-developers.com/showthread.php?t=1241005 
 * Unpack boot.img:
 
-    mkdir -p unpack
-    tools/unpackbootimg -i boot.img -o unpack
+         mkdir -p unpack
+         tools/unpackbootimg -i boot.img -o unpack
 
 * Extract boot.img-ramdisk.gz:
 
-    mkdir -p unpack/boot.img-ramdisk
-    cd unpack/boot.img-ramdisk 
-    gzip -dc ../boot.img-ramdisk.gz | cpio -i
-    cd ../../
+         mkdir -p unpack/boot.img-ramdisk
+         cd unpack/boot.img-ramdisk 
+         gzip -dc ../boot.img-ramdisk.gz | cpio -i
+         cd ../../
 
 * Package new ramdisk:
 
-    tools/mkbootfs unpack/boot.img-ramdisk | gzip > unpack/boot.img-ramdisk.gz
+        tools/mkbootfs unpack/boot.img-ramdisk | gzip > unpack/boot.img-ramdisk.gz
 
 * Create a new boot.img:
 
-    tools/mkbootimg --kernel /path/to/compiled/zImage --ramdisk unpack/boot.img-ramdisk.gz -o boot.img-repack --base `cat unpack/boot.img-base`
+        tools/mkbootimg --kernel /path/to/compiled/zImage --ramdisk unpack/boot.img-ramdisk.gz -o boot.img-repack --base `cat unpack/boot.img-base`
 
  You end up with boot.img-repack which is the flashable boot.img as in Preparing Device section.
 
