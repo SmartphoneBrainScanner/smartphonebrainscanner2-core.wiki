@@ -1,1 +1,5 @@
-sidebar
+* [[Home]]
+* [[Getting Started]]
+* [[Tutorial]]
+* [[Documentation]]
+  * [[Linux]]
