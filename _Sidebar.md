@@ -1,6 +1,7 @@
 * [[Home]]
 * [[Getting Started]]
 * [[Tutorial]]
+* [[Applications]]
 * [[Documentation]]
   * [[Linux]]
 * [[Data Handling]]
