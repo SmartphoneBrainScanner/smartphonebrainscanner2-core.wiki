@@ -6,4 +6,4 @@ Default applications for SBS2, including sbs2-HelloWorld can be found in a separ
 
 ## Setting up the project
 
-SBS2 framework is written in Qt C++
+SBS2 framework is written in Qt C++. This means that the same code-base can be compiled and deployed on many different platforms. The platform-specific bits are described in the wiki
