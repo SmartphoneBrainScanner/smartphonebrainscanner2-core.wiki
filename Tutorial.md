@@ -127,3 +127,44 @@ Qt support several frameworks for creating UI and visualizations. [QML](http://q
 	        opacity: page.packetCounter/16.0
         }
     }
+
+That's it, the basic visualization is now ready to receive the time ticks and values.
+
+## Putting everything together
+
+Qt offers a system of signals and slots for communication between various components. This is how our callback and visualization will communicate, the only thing left is to connect them. 
+
+Change `main.cpp` to:
+
+    #include <QApplication>
+    #include "qmlapplicationviewer.h"
+    #include <QtDeclarative>
+    
+    #include <mycallback.h>
+    #include <hardware/emotiv/sbs2emotivdatareader.h>
+    
+    Q_DECL_EXPORT int main(int argc, char *argv[])
+    {
+        QScopedPointer<QApplication> app(createApplication(argc, argv));
+    
+        qDebug() << "catalogPath: "<<Sbs2Common::setDefaultCatalogPath();
+        qDebug() << "rootAppPath: "<<Sbs2Common::setDefaultRootAppPath();
+    
+        MyCallback* myCallback = new MyCallback();
+        Sbs2EmotivDataReader* sbs2DataReader = Sbs2EmotivDataReader::New(myCallback,0);
+    
+        QmlApplicationViewer viewer;
+        viewer.setOrientation(QmlApplicationViewer::ScreenOrientationAuto);
+        viewer.setMainQmlFile(QLatin1String("qml/sbs2-HelloWorld/main.qml"));
+        viewer.showExpanded();
+    
+        QObject *rootObject = dynamic_cast<QObject*>(viewer.rootObject());
+    
+        QObject::connect(myCallback,SIGNAL(timeTick8()),rootObject,SLOT(timeTick()));
+        QObject::connect(myCallback,SIGNAL(valueSignal(QVariant)),rootObject,SLOT(channelValue(QVariant)));
+    
+        QObject::connect(app.data(), SIGNAL(aboutToQuit()), sbs2DataReader, SLOT(aboutToQuit()));
+        QObject::connect((QObject*)viewer.engine(), SIGNAL(quit()), app.data(), SLOT(quit()));
+    
+        return app->exec();
+    } 
