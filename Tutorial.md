@@ -28,3 +28,44 @@ The [[Architecture]] if SBS2 projects is build around callback object, receiving
 Add New... to your project, choose C++ Class and set it as shown here:
 
 [[Images/Tutorial/mycallback.png]]  
+
+Modify `mycallback.h` so it contains:
+
+    #ifndef MYCALLBACK_H
+    #define MYCALLBACK_H
+    
+    #include <sbs2callback.h>
+    
+    class MyCallback : public Sbs2Callback
+    {
+        Q_OBJECT
+    public:
+        explicit MyCallback(QObject *parent = 0);
+        void getData(Sbs2Packet *packet);
+    signals:
+        void valueSignal(QVariant value);
+    public slots:
+    };
+    
+    #endif // MYCALLBACK_H
+
+Now `mycallback.cpp` needs to reimplement `void getData(Sbs2Packet* packet)` method:
+
+    #include "mycallback.h"
+    
+    MyCallback::MyCallback(QObject *parent) :
+        Sbs2Callback(parent)
+    {
+    }
+    
+    void MyCallback::getData(Sbs2Packet *packet)
+    {
+        setPacket(packet);
+    
+        if (currentPacketCounter%8 == 0)
+	        emit timeTick8();
+    
+        emit valueSignal((QVariant)thisPacket->filteredValues["O2"]);
+    }
+
+This object will emit a timeTick signal every 8 packets (about 62.5 milliseconds) and the value of single EEG channel (O2) from every packet.
