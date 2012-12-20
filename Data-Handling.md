@@ -1,5 +1,3 @@
-## Data Handling
-
 SBS2 can be used to record EEG data, timed information about events (such as stimuli presentation or user responses), and data from other sensors.
 
 ## Files Format
