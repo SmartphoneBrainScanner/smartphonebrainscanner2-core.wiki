@@ -33,21 +33,19 @@ Other events can be simply added in the code using `insertIntoMetaFile(QString e
 
 Using both .raw file and .meta file a .txt file can be produced using Python script (see next section). This is file containing EEG recording as a space-separate columns. The file looks like this:
 
-{{{
-no timestamp gyroX gyroY P7 FC6 T7 P8 O2 O1 FC5 F3 F4 T8 F7 F8 AF4 AF3 counter cq
-1 1337342088724 1497 1804 6931 8451 8806 9136 9082 8380 8641 8632 8490 8736 7474 8620 8752 8267 3 F7:515
-2 1337342088732 1498 1804 6936 8441 8793 9126 9101 8393 8633 8613 8473 8736 7447 8595 8730 8246 4 T7:521
-3 1337342088740 1498 1802 6937 8418 8777 9106 9096 8389 8603 8599 8464 8709 7440 8568 8716 8227 5 P7:483
-4 1337342088747 1498 1804 6953 8439 8770 9119 9102 8399 8605 8611 8475 8739 7444 8579 8732 8229 6 O1:510
-5 1337342088755 1499 1804 6955 8471 8749 9121 9101 8394 8628 8629 8481 8774 7440 8595 8747 8238 7 O2:470
-6 1337342088763 1498 1806 6929 8466 8734 9122 9071 8362 8622 8626 8473 8762 7446 8574 8737 8239 8 P8:467
-7 1337342088771 1499 1807 6918 8457 8753 9138 9068 8354 8607 8628 8475 8765 7438 8542 8725 8231 9 T8:476
-8 1337342088779 1498 1807 6925 8471 8767 9117 9086 8387 8622 8637 8479 8789 7439 8539 8731 8231 10 F8:495
-9 1337342088786 1499 1806 6914 8473 8766 9051 9076 8397 8644 8629 8462 8785 7480 8535 8734 8233 11 AF4:474
-10 1337342088794 1497 1804 6900 8455 8771 9059 9056 8367 8634 8609 8440 8789 7498 8508 8715 8218 12 FC6:486
-11 1337342088802 1498 1805 6902 8451 8774 9104 9051 8354 8632 8602 8434 8815 7498 8475 8699 8208 13 F4:448
-12 1337342088810 1497 1803 6901 8452 8771 9081 9054 8367 8654 8604 8432 8829 7528 8439 8700 8214 14
-}}}
+    no timestamp gyroX gyroY P7 FC6 T7 P8 O2 O1 FC5 F3 F4 T8 F7 F8 AF4 AF3 counter cq  
+    1 1337342088724 1497 1804 6931 8451 8806 9136 9082 8380 8641 8632 8490 8736 7474 8620 8752 8267 3 F7:515
+    2 1337342088732 1498 1804 6936 8441 8793 9126 9101 8393 8633 8613 8473 8736 7447 8595 8730 8246 4 T7:521
+    3 1337342088740 1498 1802 6937 8418 8777 9106 9096 8389 8603 8599 8464 8709 7440 8568 8716 8227 5 P7:483
+    4 1337342088747 1498 1804 6953 8439 8770 9119 9102 8399 8605 8611 8475 8739 7444 8579 8732 8229 6 O1:510
+    5 1337342088755 1499 1804 6955 8471 8749 9121 9101 8394 8628 8629 8481 8774 7440 8595 8747 8238 7 O2:470
+    6 1337342088763 1498 1806 6929 8466 8734 9122 9071 8362 8622 8626 8473 8762 7446 8574 8737 8239 8 P8:467
+    7 1337342088771 1499 1807 6918 8457 8753 9138 9068 8354 8607 8628 8475 8765 7438 8542 8725 8231 9 T8:476
+    8 1337342088779 1498 1807 6925 8471 8767 9117 9086 8387 8622 8637 8479 8789 7439 8539 8731 8231 10 F8:495
+    9 1337342088786 1499 1806 6914 8473 8766 9051 9076 8397 8644 8629 8462 8785 7480 8535 8734 8233 11 AF4:474
+    10 1337342088794 1497 1804 6900 8455 8771 9059 9056 8367 8634 8609 8440 8789 7498 8508 8715 8218 12 FC6:486
+    11 1337342088802 1498 1805 6902 8451 8774 9104 9051 8354 8632 8602 8434 8815 7498 8475 8699 8208 13 F4:448
+    12 1337342088810 1497 1803 6901 8452 8771 9081 9054 8367 8654 8604 8432 8829 7528 8439 8700 8214 14
 
 The columns denote:
 
@@ -62,52 +60,40 @@ The columns denote:
 
 By default, all files produced by SBS2 are placed in the same directory. This directory is set by calling:
 
-{{{
-Sbs2Common::setDefaultCatalogPath();
-}}}
-
-or
-
-{{{
-Sbs2Common::setCatalogPath(QString catalogPath_)
-}}}
-
+    Sbs2Common::setDefaultCatalogPath();
+and
+    Sbs2Common::setCatalogPath(QString catalogPath_)
 
 The default locations are:
 
-{{{
-#ifdef Q_WS_MAEMO_5
-    Sbs2Common::setCatalogPath("/home/user/MyDocs/smartphonebrainscanner2_readings/");
-#elif defined(Q_OS_ANDROID)
-    Sbs2Common::setCatalogPath("/sdcard/smartphonebrainscanner2_readings/");
-#else
-    Sbs2Common::setCatalogPath(QDir::toNativeSeparators(QDir::homePath())+"/smartphonebrainscanner2_readings/");
-#endif
-}}}
+    #ifdef Q_WS_MAEMO_5
+      Sbs2Common::setCatalogPath("/home/user/MyDocs/smartphonebrainscanner2_readings/");
+    #elif defined(Q_OS_ANDROID)
+      Sbs2Common::setCatalogPath("/sdcard/smartphonebrainscanner2_readings/");
+    #else
+      Sbs2Common::setCatalogPath(QDir::toNativeSeparators(QDir::homePath())+"/smartphonebrainscanner2_readings/");
+    #endif
 
 ## Python
 
 Raw EEG recording and .meta file can be combined into .txt space-separated file using decodeData.py available in core/scripts/python.
 Simply place .raw and .meta file in the same location and run the script pointing to the raw file:
 
-{{{
-python decodeData.py /path/to/raw/file.raw
-}}}
+    python decodeData.py /path/to/raw/file.raw
 
 The script will produce output:
-{{{
-python decodeData.py /Users/arks/smartphonebrainscanner2_readings/emotivData_2012_05_18_13_54_48_.raw
-working on file /Users/arks/smartphonebrainscanner2_readings/emotivData_2012_05_18_13_54_48_
-file size is 148160
-samples in the file 4630
-META file is /Users/arks/smartphonebrainscanner2_readings/emotivData_2012_05_18_13_54_48_.meta
-time in msec
-start time 1337342088.724
-frequency 128.0
-time tick 0.0078125
-output file /Users/arks/smartphonebrainscanner2_readings/emotivData_2012_05_18_13_54_48_.txt
-finished, loss: 0 (0.00%)
-}}}
+
+    python decodeData.py /Users/arks/smartphonebrainscanner2_readings/emotivData_2012_05_18_13_54_48_.raw
+    working on file /Users/arks/smartphonebrainscanner2_readings/emotivData_2012_05_18_13_54_48_
+    file size is 148160
+    samples in the file 4630
+    META file is /Users/arks/smartphonebrainscanner2_readings/emotivData_2012_05_18_13_54_48_.meta
+    time in msec
+    start time 1337342088.724
+    frequency 128.0
+    time tick 0.0078125
+    output file /Users/arks/smartphonebrainscanner2_readings/emotivData_2012_05_18_13_54_48_.txt
+    finished, loss: 0 (0.00%)
 
 Produced .txt file will appear in the directory where the .raw and .meta files reside.
 
@@ -117,28 +103,25 @@ Produced .txt file will appear in the directory where the .raw and .meta files r
 The raw data can be imported to Matlab using the function sbs2_rawdata2matlab.m, which assumes a space-separated file .txt obtained with the python script decodeData.py (described above).
 The sbs2_rawdata2matlab.m is available in core/scripts/matlab and has the following input/output
 
-{{{
-fname = {'emotivData_2012_02_06_12_00_17_demo01'}       %Filenames (.txt & .meta)
-fpath = '/home/cs/smartphonebrainscanner2/data';  %file path
-fs = 128;       %Sampling frequency
+    fname = {'emotivData_2012_02_06_12_00_17_demo01'}       %Filenames (.txt & .meta)
+    fpath = '/home/cs/smartphonebrainscanner2/data';  %file path
+    fs = 128;       %Sampling frequency
 
+    %% Read data
+    ifiles = 1;
 
-%% Read data
-ifiles = 1;
-
-%--------------------------------------------------------------------------
-% Example without a experiment specific grouping of event names
-%--------------------------------------------------------------------------
-[data gyro mrk info] = sbs2_rawdata2matlab(fullfile(fpath,fname{ifiles}),...
-                fs,struct('noHeaderLines',1));
+    %--------------------------------------------------------------------------
+    % Example without a experiment specific grouping of event names
+    %--------------------------------------------------------------------------
+    [data gyro mrk info] = sbs2_rawdata2matlab(fullfile(fpath,fname{ifiles}),...
+                    fs,struct('noHeaderLines',1));
             
-%--------------------------------------------------------------------------
-% Example with a experiment specific grouping of event names
-%--------------------------------------------------------------------------
-fhandle_classInfo = @sbs2_demo_class; %func object for class organization.
-[data gyro mrk2 info2] = sbs2_rawdata2matlab(fullfile(fpath,fname{ifiles}),...
-                fs,struct('noHeaderLines',1,'fhandle_classInfo',fhandle_classInfo));
-}}}
+    %--------------------------------------------------------------------------
+    % Example with a experiment specific grouping of event names
+    %--------------------------------------------------------------------------
+    fhandle_classInfo = @sbs2_demo_class; %func object for class organization.
+    [data gyro mrk2 info2] = sbs2_rawdata2matlab(fullfile(fpath,fname{ifiles}),...
+                    fs,struct('noHeaderLines',1,'fhandle_classInfo',fhandle_classInfo));
 
 See also the demo script sbs2_demo_rawdata2matlab.m located in the SBS2 matlab directory for examples of how to call sbs2_rawdata2matlab.m
 
