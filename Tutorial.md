@@ -11,3 +11,11 @@ SBS2 framework is written in Qt C++. This means that the same code-base can be c
 To follow the tutorial, please install [Qt SDK](http://qt-project.org/downloads). If you would also like to develop for Android, please download [Necessitas SDK](http://necessitas.kde.org/). The latter should also allow you to compile for Linux, OSX, and Windows.
 
 Once you have Qt Creator installed, create a new Qt Quick Project. Choose Built-in elements only (for all platforms). Choose for which platforms you will be compiling the project. You now have an empty Qt project, make sure you can compile and run it.
+
+## Configuring for SBS2
+
+To add required SBS2 files to the project, open the .pro file of your project (e.g. sbs2-HelloWorld.pro) and add
+
+    include(../../smartphonebrainscanner2-core/src/sbs2.pri)
+
+If your core and apps repositories are not on the same levels, modify the above path so it points to sbs2.pri file from the core repository. You can use absolute paths. 
