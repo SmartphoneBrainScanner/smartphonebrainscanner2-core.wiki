@@ -1,0 +1,1 @@
+This wiki describes supported EEG systems. Extending SBS2 to support different systems is easy and tutorial for this is coming. SBS2 was originally created to work with Emotiv EPOC, thus some low-level code is not yet made fully generic.
