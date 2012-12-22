@@ -1,0 +1,1 @@
+Support for Nokia N900 is now being deprecated. If you have a strong need to use this hardware, let us know.
