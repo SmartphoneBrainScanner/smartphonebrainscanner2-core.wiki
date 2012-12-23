@@ -19,3 +19,4 @@
 * [[Data Handling]]
 * [[References]]
 * [[Release Notes]]
+* [[License]]
