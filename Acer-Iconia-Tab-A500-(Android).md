@@ -89,7 +89,7 @@ If your Android version is 3.2 and it is not rooted, google for instructions on 
 
 
 ### STEP 6: Place the new Kernel and the WIFI module on the device
- 1. Unzip the hidraw.zip from kernel_files_sbs2_acer_a500_1_0.zip from Downloads.
+ 1. Unzip the hidraw.zip from kernel_files_sbs2_acer_a500_1_0.zip from [[Downloads]].
  1. Take the .ko files which you created in step 5 and place them in the system/lib/modules/ folder of the attached hidraw.zip file.
  1. Take the zImage file and place it in the kernel/ folder of the attached hidraw.zip file.
  1. IMPORTANT: if your device is different than Acer Iconia A500, make sure that the updater-script points to the right mount point of the system and boot folders. (use mount command in adb shell).
