@@ -6,6 +6,7 @@
 * [[EEG Systems]]
  * [[Emotiv EPOC]]
 * [[Devices]]
+  * [[Downloads]]
   * [[Nexus 7 (Android)]]
   * [[Samsung Galaxy Note (Android)]]
   * [[Nokia N900 (Maemo 5)]]
