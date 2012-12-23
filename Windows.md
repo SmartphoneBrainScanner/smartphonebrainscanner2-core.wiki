@@ -1,0 +1,1 @@
+Support for Windows is work in progress (the issue is with low-level hidapi access). Want to help? Contact us! 
