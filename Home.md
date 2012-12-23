@@ -4,6 +4,7 @@
 SmartphoneBrainScanner2 is a framework for building cross-platform real-time EEG applications. Originally developed at Technical University of Denmark for collecting and analyzing signals from Emotiv EPOC headset, its extensible architecture allows working with various EEG systems and multiple platforms.
 
 # [Get Started →](https://github.com/h0pbeat/smartphonebrainscanner2-core/wiki/Getting-Started)
+# [Contact →](https://github.com/h0pbeat/smartphonebrainscanner2-core/wiki/Contact)
 
 
 [[Images/brain_background.jpg]]
@@ -51,5 +52,3 @@ This work is supported in part by
 * [Nokia](http://www.nokia.com) (we thank Nokia for partly sponsoring hardware for the project) 
 
 [[Images/acknowledgement.png]]
-
-# [Contact →](https://github.com/h0pbeat/smartphonebrainscanner2-core/wiki/Contact)
