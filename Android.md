@@ -1,6 +1,4 @@
-## Android
-
-### Screen Settings
+## Screen Settings
 
 Options such as locking screen orientation or setting it fullscreen are not currently supported directly from Qt code. Modify AndroidManifest.xml file in android folder of your app instead:
 
