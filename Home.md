@@ -7,9 +7,6 @@ SmartphoneBrainScanner2 is a framework for building cross-platform real-time EEG
 
 [[Images/brain_background.jpg]]
 
-# [Contact →](https://github.com/h0pbeat/smartphonebrainscanner2-core/wiki/Contact)
-
-
 # Cross Platform
 SmartphoneBrainScanner2 is written in [Qt](http://qt.digia.com/), a C++ framework offering the power of the native development and unified support for multiple platforms. Plus the UI can be created in QML, high-level declarative UI framework. 
 SBS2 can be compiled for every platform supporting Qt 4, including Linux, OSX, Windows, Android, Maemo 5, MeeGo. Although not yet attempted, it should also work on iOS and BlackBerry OS.
@@ -43,6 +40,8 @@ A. Stopczynski, J. E. Larsen, C. Stahlhut, M. K. Petersen, & L. K. Hansen (2011)
 * Michael Kai Petersen, DTU Informatics
 * Jakob Eg Larsen, DTU Informatics
 * Lars Kai Hansen, DTU Informatics
+
+# [Contact →](https://github.com/h0pbeat/smartphonebrainscanner2-core/wiki/Contact)
 
 
 # Acknowledgement
