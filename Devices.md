@@ -1,1 +1,1 @@
-SBS2 applications can run on a wide variety of devices. Computers running full-fledged Linux or OSX should not require any additional steps. For the embedded devices, the preparation steps are described in those subsections.
+SBS2 applications can run on a wide variety of devices. Computers running full-fledged Linux or OSX should not require any additional steps. For the embedded devices, the preparation steps are described in these subsections.
