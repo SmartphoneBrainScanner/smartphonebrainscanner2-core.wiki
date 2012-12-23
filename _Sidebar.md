@@ -2,6 +2,7 @@
 * [[Getting Started]]
 * [[Tutorial]]
 * [[Architecture]]
+ * [[Sparse-Source-Reconstruction]]
 * [[EEG Systems]]
  * [[Emotiv EPOC]]
 * [[Devices]]
