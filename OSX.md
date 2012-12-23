@@ -1,14 +1,6 @@
-#summary OSX-specific things.
+## Data reading
 
-= OSX =
-
-== General ==
-
-OSX supports all major functions of SBS2.
-
-== Data reading ==
-
-Data reading on OSX is performed using [http://www.signal11.us/oss/hidapi/ hidapi]. Unluckily there is a bug (seems like race condition) that sometimes prevent the app from starting to read the data from the device. Restarting the app one or several times fixes it, but the problem occurs randomly. Once data reading starts, it is reliable. See issue 1.
+Data reading on OSX is performed using [hidapi](http://www.signal11.us/oss/hidapi/). 
 
 ## OpenGL
 
