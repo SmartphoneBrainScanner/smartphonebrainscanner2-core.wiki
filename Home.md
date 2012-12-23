@@ -41,7 +41,7 @@ A. Stopczynski, J. E. Larsen, C. Stahlhut, M. K. Petersen, & L. K. Hansen (2011)
 * Jakob Eg Larsen, DTU Informatics
 * Lars Kai Hansen, DTU Informatics
 
-# [Contact →](https://github.com/h0pbeat/smartphonebrainscanner2-core/wiki/Contact)
+# [Contact →](https://github.com/SmartphoneBrainScanner/smartphonebrainscanner2-core/wiki/Contact)
 
 
 # Acknowledgement
