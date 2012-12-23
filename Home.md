@@ -4,10 +4,11 @@
 SmartphoneBrainScanner2 is a framework for building cross-platform real-time EEG applications. Originally developed at Technical University of Denmark for collecting and analyzing signals from Emotiv EPOC headset, its extensible architecture allows working with various EEG systems and multiple platforms.
 
 # [Get Started →](https://github.com/h0pbeat/smartphonebrainscanner2-core/wiki/Getting-Started)
-# [Contact →](https://github.com/h0pbeat/smartphonebrainscanner2-core/wiki/Contact)
-
 
 [[Images/brain_background.jpg]]
+
+# [Contact →](https://github.com/h0pbeat/smartphonebrainscanner2-core/wiki/Contact)
+
 
 # Cross Platform
 SmartphoneBrainScanner2 is written in [Qt](http://qt.digia.com/), a C++ framework offering the power of the native development and unified support for multiple platforms. Plus the UI can be created in QML, high-level declarative UI framework. 
