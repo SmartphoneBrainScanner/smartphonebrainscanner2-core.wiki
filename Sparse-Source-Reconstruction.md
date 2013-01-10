@@ -33,11 +33,7 @@ Input arguments:
 * lambdas: Vector that contains all the regularization parameters to be used in the cross-validation
 * error_tol: 
 
-The main method of this class is the function *doRec*:
-* Receive an EEG measurements matrix (Y)
-* Pre-process the data
-* Perform cross-validation to select the best regularization parameter
-* Return the reconstructed sources matrix S
+This is the main method of the SparseReconstrucion class. It receives an EEG measurements matrix (Y_input), pre-process it (subtract the row-mean), perform cross-validation to select the best regularization parameter and return the reconstructed sources matrix S_output.
 
 
 ## Under construction...
