@@ -18,7 +18,7 @@ Input arguments:
 * numDatosTrain_input: To be used in future versions of the cross-validation function
 * numDatosTest_input: To be used in future versions of the cross-validation function
 
-## Methods:
+## Methods
 
 * void doRec(DTU::DtuArray2D<double> *Y_input,
 DTU::DtuArray2D<double> *S_output,
