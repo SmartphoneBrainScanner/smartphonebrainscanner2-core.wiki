@@ -24,7 +24,14 @@ Input arguments:
 DTU::DtuArray2D<double> *S_output,
 int *isSourceReconstructionReady,
 vector<double> &lambdas,
-double *error_tol);
+double *error_tol)
+
+Input arguments:
+* Y_input:
+* S_output:
+* isSourceReconstructionReady:
+* lambdas:
+* error_tol:
 
 The main method of this class is the function *doRec*:
 * Receive an EEG measurements matrix (Y)
