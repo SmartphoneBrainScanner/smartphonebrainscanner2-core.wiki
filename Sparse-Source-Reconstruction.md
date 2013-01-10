@@ -1,7 +1,10 @@
 ## Introduction
 
 SparseReconstruction is a class that contains a set of methods for solving the EEG inverse problem using structured sparsity techniques based on the Fast Iterative Shrinkage Thresholding Algorithm (FISTA).
-
+In the following, we will use the following notation:
+* Y: EEG measurements matrix
+* S: sources matrix
+* A: Lead-Field matrix
 
 
 ## Constructor
