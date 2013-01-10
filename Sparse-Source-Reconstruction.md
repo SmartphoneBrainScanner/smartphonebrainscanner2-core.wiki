@@ -10,14 +10,19 @@ In the following, we will use the following notation:
 ## Constructor
 *SparseReconstruction*(QObject *parent = 0, int channels_input=14, int sources_input=1028,
 int sourcesReconstructionDelta_input=8, int numDatosTrain_input = 8, int numDatosTest_input = 6)
-*channels_input: Number of rows of the matrix Y
-*sources_input= Number of rows of the matrix S
-*sourcesReconstructionDelta_input: Number of columns of the matrix Y
-*numDatosTrain_input: To be used in future versions of the cross-validation function
-*numDatosTest_input: To be used in future versions of the cross-validation function
+
+Input arguments:
+* channels_input: Number of rows of the matrix Y
+* sources_input= Number of rows of the matrix S
+* sourcesReconstructionDelta_input: Number of columns of the matrix Y
+* numDatosTrain_input: To be used in future versions of the cross-validation function
+* numDatosTest_input: To be used in future versions of the cross-validation function
 
 The main method of this class is the function *doRec*:
 * Receive an EEG measurements matrix (Y)
 * Pre-process the data
 * Perform cross-validation to select the best regularization parameter
 * Return the reconstructed sources matrix S
+
+
+## Under construction
