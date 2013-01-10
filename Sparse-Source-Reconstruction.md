@@ -20,7 +20,7 @@ Input arguments:
 
 ## Methods
 
-* void doRec(DTU::DtuArray2D<double> *Y_input,
+* void *doRec*(DTU::DtuArray2D<double> *Y_input,
 DTU::DtuArray2D<double> *S_output,
 int *isSourceReconstructionReady,
 vector<double> &lambdas,
