@@ -5,7 +5,7 @@ SparseReconstruction is a class that contains a set of methods for solving the E
 
 
 ## Constructor
-SparseReconstruction(QObject *parent = 0, int channels_input=14, int sources_input=1028,
+*SparseReconstruction*(QObject *parent = 0, int channels_input=14, int sources_input=1028,
 int sourcesReconstructionDelta_input=8, int numDatosTrain_input = 8, int numDatosTest_input = 6)
 
 The main method of this class is the function *doRec*:
