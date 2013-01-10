@@ -27,11 +27,11 @@ vector<double> &lambdas,
 double *error_tol)
 
 Input arguments:
-* Y_input:
-* S_output:
-* isSourceReconstructionReady:
-* lambdas:
-* error_tol:
+* Y_input: EEG measurements matrix
+* S_output: Matrix estimated by the algorithm
+* isSourceReconstructionReady: Flag that indicates if the reconstruction has finished
+* lambdas: Vector that contains all the regularization parameters to be used in the cross-validation
+* error_tol: 
 
 The main method of this class is the function *doRec*:
 * Receive an EEG measurements matrix (Y)
@@ -40,4 +40,4 @@ The main method of this class is the function *doRec*:
 * Return the reconstructed sources matrix S
 
 
-## Under construction
+## Under construction...
