@@ -1,7 +1,6 @@
 ## Introduction
 
-Sparsesourcereconstruction is class that contains a set of methods for performing structured sparse reconstruction using the Fast Iterative Shrinkage Thresholding
-Algorithm.
+SparseReconstruction is a class that contains a set of methods for performing structured sparse reconstruction using the Fast Iterative Shrinkage Thresholding Algorithm (FISTA).
 
 
 ## Details
