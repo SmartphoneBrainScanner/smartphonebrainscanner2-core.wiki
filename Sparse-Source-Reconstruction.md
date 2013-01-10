@@ -1,6 +1,7 @@
 ## Introduction
 
-SparseReconstruction is a class that contains a set of methods for performing structured sparse reconstruction using the Fast Iterative Shrinkage Thresholding Algorithm (FISTA).
+SparseReconstruction is a class that contains a set of methods for solving the EEG inverse problem using structured sparsity techniques beased on the Fast Iterative Shrinkage Thresholding Algorithm (FISTA).
+
 
 
 ## Details
