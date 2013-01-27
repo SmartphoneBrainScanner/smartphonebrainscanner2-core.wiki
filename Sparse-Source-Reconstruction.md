@@ -22,10 +22,13 @@ Input arguments:
 Example of usage:
 
 int channels = 14;
+
 int sources = 1028;
+
 int sourcesReconstructionDelta = 8;
 
 int numDatosTrain = 8;
+
 int numDatosTest = 6;
 
 SparseReconstruction *sparseReconstruction;
