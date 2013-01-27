@@ -36,6 +36,16 @@ SparseReconstruction *sparseReconstruction;
 sparseReconstruction = new SparseReconstruction(
         0,channels,sources,sourcesReconstructionDelta,numDatosTrain, numDatosTest);
 
+*Note*: At the moment, the lead-field matrix (A) and the Lipschitz constant for the gradient of the reconstruction error (L)
+are loaded internally inside the constructor.
+
+DTU::DtuArray2D<double> *A_normalized;
+double L;
+
+loadData("/sdcard/smartphonebrainscanner2_data/newforwardmodel_spheres_reduced_1028.txt",A_normalized);
+
+loadData("/sdcard/smartphonebrainscanner2_data/L_forwardmodel_sphere_reduced_1028.txt",&L);
+
 
 ## Methods
 
