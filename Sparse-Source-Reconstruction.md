@@ -40,6 +40,7 @@ sparseReconstruction = new SparseReconstruction(
 are loaded internally inside the constructor.
 
 DTU::DtuArray2D<double> *A_normalized;
+
 double L;
 
 loadData("/sdcard/smartphonebrainscanner2_data/newforwardmodel_spheres_reduced_1028.txt",A_normalized);
