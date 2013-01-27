@@ -92,5 +92,3 @@ double error_tol = 0.0001;
 sparseReconstruction->doRec(Y,S,&isSourceReconstructionReady,lambdas, &error_tol);
 
 
-
-## Under construction...
