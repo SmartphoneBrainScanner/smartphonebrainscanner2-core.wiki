@@ -2,9 +2,10 @@
 
 SparseReconstruction is a class that contains a set of methods for solving the EEG inverse problem using structured sparsity techniques based on the Fast Iterative Shrinkage Thresholding Algorithm (FISTA).
 In the following, we will use the following notation:
-* Y: EEG measurements matrix. 
+* Y: EEG measurements matrix
 * S: sources matrix
 * A: Lead-Field matrix
+* L: Lipschitz constant for the gradient of the reconstruction error.
 
 
 ## Constructor
@@ -17,6 +18,21 @@ Input arguments:
 * sourcesReconstructionDelta_input: Number of columns of the matrix Y
 * numDatosTrain_input: To be used in future versions of the cross-validation function
 * numDatosTest_input: To be used in future versions of the cross-validation function
+
+Example of usage:
+
+int channels = 14;
+int sources = 1028;
+int sourcesReconstructionDelta = 8;
+
+int numDatosTrain = 8;
+int numDatosTest = 6;
+
+SparseReconstruction *sparseReconstruction;
+
+sparseReconstruction = new SparseReconstruction(
+        0,channels,sources,sourcesReconstructionDelta,numDatosTrain, numDatosTest);
+
 
 ## Methods
 
