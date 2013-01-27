@@ -65,5 +65,24 @@ Input arguments:
 
 This is the main method of the SparseReconstrucion class. It receives an EEG measurements matrix (Y_input), which it is preprocessed (subtract the row-mean). It then performs cross-validation to select the best regularization parameter, and finally, it returns the reconstructed sources matrix S_output.
 
+Example of usage:
+
+DTU::DtuArray2D<double> *Y = new DTU::DtuArray2D<double>(channels, sourcesReconstructionDelta);//channel matrix
+DTU::DtuArray2D<double> *S = new DTU::DtuArray2D<double>(sources, sourcesReconstructionDelta);//sources matrix
+
+vector<double> lambdas;
+lambdas = vector<double>(5);
+lambdas[0]=0.01;
+lambdas[1]=0.1;
+lambdas[2]=1;
+lambdas[3]=10;
+lambdas[4]=100;
+
+int isSourceReconstructionReady = 0;
+double error_tol = 0.0001;
+
+sparseReconstruction->doRec(Y,S,&isSourceReconstructionReady,lambdas, &error_tol);
+
+
 
 ## Under construction...
