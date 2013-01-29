@@ -10,6 +10,7 @@ Nexus 7 uses micro usb OTG cable for connecting USB devices.  Such cables can be
 
 * Unlock the bootloader of the device using these [instructions](http://www.droid-life.com/2012/07/17/how-to-unlock-the-nexus-7-bootloader/)
 * Root device using for example this [software](http://forum.xda-developers.com/showthread.php?t=1766475). Nexus device can be easily rooted by flashing superuser binaries.
+ * Alternatively flash clockwormod recovery directly using ./fastboot flash recovery /path/to/recovery-clockwork-XXX-grouper.img
 * Flash device using boot.img_nexus7_1_0/boot.img_nexus7_1_0_4_1_2/boot.img_nexus7_1_0_4_2 (depending on your Android version) from [[Downloads]]. You can flash temporarily using 
 
             fastboot boot  boot.img_nexus7_1_0
