@@ -21,9 +21,9 @@ Nexus 7 uses micro usb OTG cable for connecting USB devices.  Such cables can be
 
 see http://wiki.cyanogenmod.com/wiki/Fastboot
 
-At that point, when Emotiv EPOC USB dongle is connected, it will be mounted in /dev/hidraw1 and can be read by SBS2 applications.
-
 * Install SuperSU binary via CWM: download binary from http://download.chainfire.eu/310/SuperSU/UPDATE-SuperSU-v1.04.zip, put on sdcard, reboot into recovery, chose install zip from sdcard, navigate to find SuperSU, install.
+
+At that point, when Emotiv EPOC USB dongle is connected, it will be mounted in /dev/hidraw1 and can be read by SBS2 applications.
 
 ## Compiling Kernel
 
