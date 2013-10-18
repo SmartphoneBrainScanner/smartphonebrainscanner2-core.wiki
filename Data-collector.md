@@ -1,4 +1,4 @@
-Data Collector is an application designed to record data from EEG device and to write the in the form of two files: .raw which contains the EEG Data and .meta that contains the information about the experiment.
+Data Collector is an application designed to record data from EEG device and to write the in the form of two files (.raw & .meta)
 
 
 ## Using the applicaton
