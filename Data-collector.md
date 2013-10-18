@@ -4,6 +4,7 @@ Data Collector is an application designed to record data from EEG device and to 
 ## Using the applicaton
 
 **Set up page**
+***
 in this page you enter the data
 
 
