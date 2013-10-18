@@ -14,6 +14,7 @@
   * [[Acer Iconia Tab A500 (Android)]]
 * [[Applications]]
  * [[Hello World]]
+ * [[EEG Viewer]]
 * [[Documentation]]
  * [[Linux]]
  * [[Android]]
