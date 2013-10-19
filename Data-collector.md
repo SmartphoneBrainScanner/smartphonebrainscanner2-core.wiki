@@ -21,3 +21,6 @@ In the top left corner you should see the information about the session which yo
 
 If the data emitter and receiver are set up correctly you should instantly see the number in the middle of the screen to increase, it denotes the number of data packages that has been received by the application. In case the number stays at "00" check whether the emocap is turned on and if the bluetooth receiver is plugged in to your device.
 
+When the session is finished press "Save & Quit" button in the top right corner (or leave the application in any other way) and the data will be stored on your device.
+
+To interpret these files see the page about [Data Handling](https://github.com/SmartphoneBrainScanner/smartphonebrainscanner2-core/wiki/Data-Handling)
