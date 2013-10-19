@@ -1,3 +1,5 @@
+Each of the lines represents a signal from relevant EEG electrode.
+
 **Filter off / 8-30Hz** Activates a bandpass filter on all of the signals
 
 **time series / frequency** Switches the view between displaying data as they come in time and the frequency spectrum of each signal.
