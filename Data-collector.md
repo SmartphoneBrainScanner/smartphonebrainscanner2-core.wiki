@@ -1,7 +1,13 @@
 Data Collector is an application designed to record data from EEG device and to write the in the form of two files (.raw & .meta)
 
 
+# Using the applicaton
+
 ## Using the applicaton
+
+### Using the applicaton
+
+#### Using the applicaton
 
 **Set up page** </br> </br> 
 Once you have successfully installed the application on your device, you should see the page as below
