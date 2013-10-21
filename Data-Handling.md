@@ -4,8 +4,8 @@ SBS2 can be used to record EEG data, timed information about events (such as sti
 
 Sbs2 by default creates two type of files for every recording:
 
-  * sbs2data_<timeStamp>_<userName>.raw
-  * sbs2data_<timeStamp>_<userName>.meta
+  * sbs2data_\<timeStamp\>_\<userName\>.raw
+  * sbs2data_\<timeStamp\>_\<userName\>.meta
 
 ### .raw file
 
