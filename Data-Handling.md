@@ -3,7 +3,7 @@ SBS2 can be used to record EEG data, timed information about events (such as sti
 Sbs2 by default creates two type of files for every recording:
 
   * [sbs2data_\<timeStamp\>_\<subjectName\>.raw](https://github.com/SmartphoneBrainScanner/smartphonebrainscanner2-core/wiki/Data-Handling#raw-file)
-  * sbs2data_\<timeStamp\>_\<subjectName\>.meta
+  * [sbs2data_\<timeStamp\>_\<subjectName\>.meta](https://github.com/SmartphoneBrainScanner/smartphonebrainscanner2-core/wiki/Data-Handling#meta-file)
 
 ## Files Location
 
