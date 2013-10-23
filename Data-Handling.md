@@ -8,7 +8,7 @@ Sbs2 by default creates two type of files for every recording:
 After the recording of EEG data is completed, you should be able to find two above files in
 "smartphonebrainscanner2_readings" directory on your tablet/smartphone's sd card 
 
-(for developers: [Path generation](https://github.com/SmartphoneBrainScanner/smartphonebrainscanner2-core/wiki/Data-Handling#set-files-locatdion))
+(for developers: [Set files location](https://github.com/SmartphoneBrainScanner/smartphonebrainscanner2-core/wiki/Data-Handling#set-files-location))
 
 
 
