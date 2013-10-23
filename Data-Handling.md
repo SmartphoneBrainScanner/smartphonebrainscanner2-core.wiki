@@ -8,7 +8,7 @@ Sbs2 by default creates two type of files for every recording:
 After the recording of EEG data is completed, you should be able to find two above files in
 "smartphonebrainscanner2_readings" directory on your tablet/smartphone's sd card 
 
-(for developers: [Path generation](https://github.com/SmartphoneBrainScanner/smartphonebrainscanner2-core/wiki/Data-Handling#files-location))
+(for developers: [Path generation](https://github.com/SmartphoneBrainScanner/smartphonebrainscanner2-core/wiki/Data-Handling#set-files-location))
 
 
 
@@ -132,7 +132,7 @@ The columns denote:
   * cq - channel quality field present only in packets 0-13 and 64-77 (cq value for 14 channels twice a second). The values translate to Emotiv SDK:  black < 81, red < 221, orange < 314, yellow < 407, green >= 407
 
 
-## Files Location
+## Set files location
 
 By default, all files produced by SBS2 are placed in the same directory. This directory is set by calling:
 
