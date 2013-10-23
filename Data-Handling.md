@@ -14,9 +14,12 @@ After the recording of EEG data is completed, you should be able to find two abo
 
 ## Python
 
-Raw EEG recording and .meta file can be combined into [.txt](https://github.com/SmartphoneBrainScanner/smartphonebrainscanner2-core/wiki/Data-Handling#txt-file) space-separated file using decodeData.py available in [core/scripts/python](https://github.com/SmartphoneBrainScanner/smartphonebrainscanner2-core/tree/master/scripts/python).
-Simply place .raw and .meta file in the same location and run the script pointing to the raw file:
+Raw EEG recording and .meta file can be combined into [.txt](https://github.com/SmartphoneBrainScanner/smartphonebrainscanner2-core/wiki/Data-Handling#txt-file) space-separated file using python script. To do so, go [here] (https://github.com/SmartphoneBrainScanner/smartphonebrainscanner2-core/tree/master/scripts/python), right click on 'decodeData.py' file, select 'save link as' and chose the location on your computer **where .raw and .meta files are saved**. 
 
+Now run the script using pointing to .raw file
+####Windows
+
+####LINUX 
     python decodeData.py /path/to/raw/file.raw
 
 The script will produce output:
