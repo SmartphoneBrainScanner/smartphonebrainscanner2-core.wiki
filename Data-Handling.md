@@ -20,8 +20,7 @@ Now run the script adding path to .raw file as an argument.
 ######Windows
 In a command line terminal (Start->Run->cmd) type:
     sdfs
-   sdfdf
-     fsdf
+
     
 ######LINUX 
     python decodeData.py /path/to/raw/file.raw
