@@ -5,6 +5,7 @@ Sbs2 by default creates two type of files for every recording:
   * [sbs2data_\<timeStamp\>_\<subjectName\>.raw](https://github.com/SmartphoneBrainScanner/smartphonebrainscanner2-core/wiki/Data-Handling#raw-file)
   * [sbs2data_\<timeStamp\>_\<subjectName\>.meta](https://github.com/SmartphoneBrainScanner/smartphonebrainscanner2-core/wiki/Data-Handling#meta-file)
 
+######Location
 After the recording of EEG data is completed, you should be able to find two above files in
 "smartphonebrainscanner2_readings" directory on your tablet/smartphone's sd card 
 
