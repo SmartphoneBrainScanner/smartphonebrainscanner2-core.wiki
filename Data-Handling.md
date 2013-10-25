@@ -11,13 +11,15 @@ After the recording of EEG data is completed, you should be able to find two abo
 
 (for developers: [Set files location](https://github.com/SmartphoneBrainScanner/smartphonebrainscanner2-core/wiki/Data-Handling#set-files-location))
 
+#### Files handling
+To convert these files into other convenient formats go to [core repository](https://github.com/SmartphoneBrainScanner/smartphonebrainscanner2-core) on GitHub and download the the whole package by clicking "Download ZIP" button on the right. Unzip the file and you will find all necessary scripts under 'scripts' directory.
 
+Copy the .raw and .meta files from your EEG recording device to your computer and you are ready to start converting.
 
 ## Python
 
-Raw EEG recording and .meta file can be combined into [.txt](https://github.com/SmartphoneBrainScanner/smartphonebrainscanner2-core/wiki/Data-Handling#txt-file) space-separated file using python script. To do so, go [here] (https://raw.github.com/SmartphoneBrainScanner/smartphonebrainscanner2-core/master/scripts/python/decodeData.py), right click on the page, select 'save as' and chose the location on your computer **where .raw and .meta files are saved**. 
+Raw EEG recording and .meta file can be combined into [.txt](https://github.com/SmartphoneBrainScanner/smartphonebrainscanner2-core/wiki/Data-Handling#txt-file) space-separated file using python script. For this you will need the decodeData.py file from 'scripts/python' directory in the core package that you have downloaded from GitHub.
 
-Now run the script adding path to .raw file as an argument.
 ####Windows
   * Install [python inerpreter](http://www.python.org/getit/) version 2.7.5 (note that using version 3.3.4 may fail to execute decodeData script) (by default in location: C:\Python27)
   * Save your decodeData.py file in the same location you installed python interpreter (e.g. C:\Python27)
@@ -40,30 +42,14 @@ Produced .txt file will appear in the directory where the .raw and .meta files r
 
 ## Matlab
 
-The raw data can be imported to Matlab using the function sbs2_rawdata2matlab.m, which assumes a space-separated file .txt obtained with the python script decodeData.py (described above).
-The sbs2_rawdata2matlab.m is available in core/scripts/matlab and has the following input/output
+When you have obtained .txt file using python script you can further manipulate it in Matlab.  
+Open Matlab and load sbs2_demo_rawdata2matlab.m file from 'scripts/matlab' in the core package.   
+Locate following two lines in the script and fill them with the name of .txt and .meta files
 
-    fname = {'emotivData_2012_02_06_12_00_17_demo01'}       %Filenames (.txt & .meta)
-    fpath = '/home/cs/smartphonebrainscanner2/data';  %file path
-    fs = 128;       %Sampling frequency
+    fname = {'emotivData_2012_02_06_12_00_17_demo01'}   %Filenames (.txt & .meta)
+    fpath = '/home/cs/smartphonebrainscanner2/data';    %file path
 
-    %% Read data
-    ifiles = 1;
-
-    %--------------------------------------------------------------------------
-    % Example without a experiment specific grouping of event names
-    %--------------------------------------------------------------------------
-    [data gyro mrk info] = sbs2_rawdata2matlab(fullfile(fpath,fname{ifiles}),...
-                    fs,struct('noHeaderLines',1));
-            
-    %--------------------------------------------------------------------------
-    % Example with a experiment specific grouping of event names
-    %--------------------------------------------------------------------------
-    fhandle_classInfo = @sbs2_demo_class; %func object for class organization.
-    [data gyro mrk2 info2] = sbs2_rawdata2matlab(fullfile(fpath,fname{ifiles}),...
-                    fs,struct('noHeaderLines',1,'fhandle_classInfo',fhandle_classInfo));
-
-See also the demo script sbs2_demo_rawdata2matlab.m located in the SBS2 matlab directory for examples of how to call sbs2_rawdata2matlab.m
+This will create the set of data in Matlab for further analysis.
 
 ### Convert data to EEGLAB format
 With the data imported to matlab this can be converted into EEGLAB for further analysis by the function sbs2_convert2eeglab.m. This function allows the user to
