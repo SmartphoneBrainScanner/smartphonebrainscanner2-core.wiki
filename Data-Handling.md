@@ -69,16 +69,11 @@ With data imported to Matlab workspace using the sbs2_rawdata2matlab.m function,
 It is possible to convert data to SPM8 format by first importing the data using the sbs2_rawdata2matlab.m and then organizing the data in accordance to the Fieldtrip format. Hereby the SPM function spm_eeg_ft2spm.m can be used to convert data from Fieldtrip format to SPM8 format.
 A demo script sbs2_demo_rawdata2spm.m illustrates how continuous raw data can be converted to SPM8 format.
 
-
 ## Files Format
-
-
 ### .raw file
-
 The .raw files contains binary, decrypted dump from the EEG system (currently Emotiv EPOC). This files does not include any timing information and is a simple stream of 32bytes/packet.
 
 ### .meta file
-
 The .meta files includes all the additional information for the EEG recording. The header (first line) is in format:
 
 username:description:timestamp_created:reserved:device_serial_number
