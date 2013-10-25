@@ -19,7 +19,8 @@ Raw EEG recording and .meta file can be combined into [.txt](https://github.com/
 
 Now run the script adding path to .raw file as an argument.
 ######Windows
-In a command line terminal (Start->Run->cmd) type:
+Insall python inerpreter 
+In a command line terminal (Start->Run->cmd or Start ‣ Programs ‣ Accessories ‣ Command Prompt) type commad 'python' if the comm
     
 ######LINUX 
     python decodeData.py /path/to/raw/file.raw
