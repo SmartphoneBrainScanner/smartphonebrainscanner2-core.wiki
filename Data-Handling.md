@@ -1,11 +1,11 @@
 SBS2 can be used to record EEG data, timed information about events (such as stimuli presentation or user responses), and data from other sensors.
-##### Files 
+#### Files 
 Sbs2 by default creates two type of files for every recording:
 
   * [sbs2data_\<timeStamp\>_\<subjectName\>.raw](https://github.com/SmartphoneBrainScanner/smartphonebrainscanner2-core/wiki/Data-Handling#raw-file)
   * [sbs2data_\<timeStamp\>_\<subjectName\>.meta](https://github.com/SmartphoneBrainScanner/smartphonebrainscanner2-core/wiki/Data-Handling#meta-file)
 
-##### Files Location
+#### Files Location
 After the recording of EEG data is completed, you should be able to find two above files in
 "smartphonebrainscanner2_readings" directory on your tablet/smartphone's sd card 
 
