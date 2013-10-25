@@ -24,7 +24,8 @@ Now run the script adding path to .raw file as an argument.
   * Open Command Prompt terminal (Start->Programs->Accessories->Command Prompt or Start->Search:"cmd") 
   * In the terminal go the folder where you have installed python, typically you would type the command "cd C:\Python27" after which you should see C:\Python27>
 
-in the Command Prompt type:  
+in the Command Prompt type:
+
     python decodeData.py /path/to/raw/file.raw
 
     
