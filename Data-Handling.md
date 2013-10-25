@@ -25,7 +25,9 @@ Now run the script adding path to .raw file as an argument.
   * In the terminal go the folder where you have installed python, typically you would type the command "cd C:\Python27" after which you should see C:\Python27>
   * now type the command:
 
+
     python decodeData.py /path/to/raw/file.raw
+
     
 ######LINUX 
     python decodeData.py /path/to/raw/file.raw
