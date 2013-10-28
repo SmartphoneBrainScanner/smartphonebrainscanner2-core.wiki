@@ -6,7 +6,7 @@ Data Collector is an application designed to record data from EEG device and to 
 ### Start Page
 Once you have successfully installed the application on your device, the page as below should appear the the screen.
 
-[[Applications/Images/DataCollector2.png]]
+[[Images/Applications/DataCollector2.png]]
 
 Here you specify the name of the subject and a 'one word' description of the current session (note that the name of the subject will be in the file names of the two generated files).
 
