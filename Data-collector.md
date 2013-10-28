@@ -14,7 +14,7 @@ To insert the data, tap onto the box under the "Subject's Name" and then enter t
 
 ### Collecting Data
 
-![Step 2](https://raw.github.com/SmartphoneBrainScanner/smartphonebrainscanner2-DataCollector/devel/Screenshots/Screenshot_2013-10-18-22-06-3sdfs2.png)
+[[Images/Applications/DataCollector2.png]]
 
 In the top left corner you should see the information about the session which you entered previously. 
 
