@@ -14,7 +14,7 @@ To insert the data, tap onto the box under the "Subject's Name" and then enter t
 
 ### Collecting Data
 
-[[Images/Applications/DataCollector2.png]]
+[[Images/Applications/DataColector/DataPage.png]]
 
 In the top left corner you should see the information about the session which you entered previously. 
 
