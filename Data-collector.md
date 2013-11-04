@@ -6,7 +6,7 @@ Data Collector is an application designed to record data from EEG device and to 
 ### Start Page
 Once you have successfully installed the application on your device, the page as below should appear the the screen.
 
-[[Images/Applications/DataColector/StartPage.png]]
+[[Images/Applications/DataCollector/StartPage.png]]
 
 Here you specify the name of the subject and a 'one word' description of the current session (note that the name of the subject will be in the file names of the two generated files).
 
@@ -14,11 +14,11 @@ To insert the data, tap onto the box under the "Subject's Name" and then enter t
 
 ### Collecting Data
 
-[[Images/Applications/DataColector/DataPage.png]]
+[[Images/Applications/DataCollector/DataPage.png]]
 
 In the top left corner you should see the information about the session which you entered previously. 
 
-[[Images/Applications/DataColector/data.png]]
+[[Images/Applications/DataCollector/data.png]]
 
 **Collected Packages:** If the data emitter and receiver are set up correctly you should instantly see this number to increase, it denotes the number of data packages that has been received by the application. In case the number stays at "00" check whether the emocap is turned on and if the bluetooth receiver is plugged in to your device.
 
@@ -28,7 +28,7 @@ In the top left corner you should see the information about the session which yo
 
 **Correct answers:** This counter is for ERP session showing how many times did the user press the correct symbol
 
-[[Images/Applications/DataColector/scalpmap.png]]
+[[Images/Applications/DataCollector/scalpmap.png]]
 
 When the session is finished press "Save & Quit" button in the top right corner (or leave the application in any other way) and the files with data will be stored on your device.
 
