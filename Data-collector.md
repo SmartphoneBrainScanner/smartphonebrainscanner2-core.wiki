@@ -18,7 +18,17 @@ To insert the data, tap onto the box under the "Subject's Name" and then enter t
 
 In the top left corner you should see the information about the session which you entered previously. 
 
-If the data emitter and receiver are set up correctly you should instantly see the number in the middle of the screen to increase, it denotes the number of data packages that has been received by the application. In case the number stays at "00" check whether the emocap is turned on and if the bluetooth receiver is plugged in to your device.
+[[Images/Applications/DataColector/data.png]]
+
+**Collected Packages:** If the data emitter and receiver are set up correctly you should instantly see this number to increase, it denotes the number of data packages that has been received by the application. In case the number stays at "00" check whether the emocap is turned on and if the bluetooth receiver is plugged in to your device.
+
+**Signal Quality:** Tells you how packets are being received every second. When this number is lower that 128 it means that there is something wrong with your Bluetooth connection or that the receiver is too far from the emitter and you are not getting all the data from emocap.
+
+**Elapsed time:** Indicates the duration of current session
+
+**Correct answers:** This counter is for ERP session showing how many times did the user press the correct symbol
+
+[[Images/Applications/DataColector/scalpmap.png]]
 
 When the session is finished press "Save & Quit" button in the top right corner (or leave the application in any other way) and the files with data will be stored on your device.
 
