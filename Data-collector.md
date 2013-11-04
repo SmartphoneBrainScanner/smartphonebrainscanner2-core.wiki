@@ -30,6 +30,10 @@ In the top left corner you should see the information about the session which yo
 
 [[Images/Applications/DataCollector/scalpmap.png]]
 
+[[Images/Applications/DataCollector/erp.png]]
+
+[[Images/Applications/DataCollector/SQ.png]]
+
 When the session is finished press "Save & Quit" button in the top right corner (or leave the application in any other way) and the files with data will be stored on your device.
 
 To interpret these files see the page about [Data Handling](https://github.com/SmartphoneBrainScanner/smartphonebrainscanner2-core/wiki/Data-Handling)
