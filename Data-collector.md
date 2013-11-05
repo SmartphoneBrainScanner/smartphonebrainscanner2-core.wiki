@@ -30,11 +30,12 @@ In the top left corner you should see the information about the session which yo
 
 #### Electrodes' signal quality map
 [[Images/Applications/DataCollector/scalpmap.png]]
-The picture in the bottom of the page shows the setup of the electrodes
+The picture in the bottom of the page shows the setup of the electrodes where each little square represents an electrode. Different colors depicts different impedance between the electrode and the reference (hence the quality of the signal received). 
 
 #### Event Related Potential (ERP) 
 [[Images/Applications/DataCollector/erp.png]]
 
+For the purpose of possessing ERPs readings the is a pair of images appearing on the screen randomly (here circle & cross). The subject will be asked to either look out for the chosen image or tap onto the preselected image in which case the 'correct answer' counter on the right will increase.
 
 #### Save & Quit
 [[Images/Applications/DataCollector/SQ.png]]
