@@ -13,7 +13,8 @@ To insert the data, tap onto the box under the "Subject's Name" and then enter t
 
 [[Images/Applications/DataCollector/DataPage.png]]
 
-In the top left corner you should see the information about the session which you entered previously. 
+This is the page where the data is being collected by the application. In the top left corner you should see the information about the session which you entered previously. Top right is the [Save & Quit Button](https://github.com/SmartphoneBrainScanner/smartphonebrainscanner2-core/wiki/_preview#save--quit), in the middle left the picture stimuli for [ERP](https://github.com/SmartphoneBrainScanner/smartphonebrainscanner2-core/wiki/_preview#event-related-potential-erp). Middle right is current [data preview](https://github.com/SmartphoneBrainScanner/smartphonebrainscanner2-core/wiki/_preview#data-preview) and on the bottom, [a map of electrodes' signals quality](https://github.com/SmartphoneBrainScanner/smartphonebrainscanner2-core/wiki/_preview#electrodes-signal-quality-map)
+
 ### Data preview
 [[Images/Applications/DataCollector/data.png]]
 
@@ -27,6 +28,7 @@ In the top left corner you should see the information about the session which yo
 
 ### Electrodes' signal quality map
 [[Images/Applications/DataCollector/scalpmap.png]]
+
 The picture in the bottom of the page shows the setup of the electrodes where each little square represents an electrode. Different colors depicts different impedance between the electrode and the reference (hence the quality of the signal received). The qualities in decreasing order are Green (best quality), Yellow, Orange, Red, Black (worst quality).
 
 You can switch between two arrangements of the electrodes ('emocap' & 'emotiv') by tapping onto the image of the map.
