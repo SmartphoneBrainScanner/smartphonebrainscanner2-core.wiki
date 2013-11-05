@@ -17,7 +17,7 @@ To insert the data, tap onto the box under the "Subject's Name" and then enter t
 [[Images/Applications/DataCollector/DataPage.png]]
 
 In the top left corner you should see the information about the session which you entered previously. 
-
+#### Data preview
 [[Images/Applications/DataCollector/data.png]]
 
 **Collected Packages:** If the data emitter and receiver are set up correctly you should instantly see this number to increase, it denotes the number of data packages that has been received by the application. In case the number stays at "00" check whether the emocap is turned on and if the bluetooth receiver is plugged in to your device.
@@ -28,10 +28,15 @@ In the top left corner you should see the information about the session which yo
 
 **Correct answers:** This counter is for ERP session showing how many times did the user press the correct symbol
 
+#### Electrodes' signal quality map
 [[Images/Applications/DataCollector/scalpmap.png]]
+The picture in the bottom of the page shows the setup of the electrodes
 
+#### Event Related Potential (ERP) 
 [[Images/Applications/DataCollector/erp.png]]
 
+
+#### Save & Quit
 [[Images/Applications/DataCollector/SQ.png]]
 
 When the session is finished press "Save & Quit" button in the top right corner (or leave the application in any other way) and the files with data will be stored on your device.
