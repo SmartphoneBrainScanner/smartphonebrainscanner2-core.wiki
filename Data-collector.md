@@ -30,7 +30,9 @@ In the top left corner you should see the information about the session which yo
 
 #### Electrodes' signal quality map
 [[Images/Applications/DataCollector/scalpmap.png]]
-The picture in the bottom of the page shows the setup of the electrodes where each little square represents an electrode. Different colors depicts different impedance between the electrode and the reference (hence the quality of the signal received). 
+The picture in the bottom of the page shows the setup of the electrodes where each little square represents an electrode. Different colors depicts different impedance between the electrode and the reference (hence the quality of the signal received). The qualities in decreasing order are Green (best quality), Yellow, Orange, Red, Black (worst quality).
+
+You can switch between two arrangements of the electrodes ('emocap' & 'emotiv') by tapping onto the image of the map.
 
 #### Event Related Potential (ERP) 
 [[Images/Applications/DataCollector/erp.png]]
