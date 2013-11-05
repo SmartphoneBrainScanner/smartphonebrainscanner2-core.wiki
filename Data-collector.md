@@ -26,17 +26,17 @@ This is the page where the data is being collected by the application. In the to
 
 **Correct answers:** This counter is for ERP session showing how many times did the user press the correct symbol
 
+### Event Related Potential (ERP) 
+[[Images/Applications/DataCollector/erp.png]]
+
+For the purpose of possessing ERPs readings the is a pair of images appearing on the screen randomly (here circle & cross). The subject will be asked to either look out for the chosen image or tap onto the preselected image in which case the 'correct answer' counter on the right will increase.
+
 ### Electrodes' signal quality map
 [[Images/Applications/DataCollector/scalpmap.png]]
 
 The picture in the bottom of the page shows the setup of the electrodes where each little square represents an electrode. Different colors depicts different impedance between the electrode and the reference (hence the quality of the signal received). The qualities in decreasing order are Green (best quality), Yellow, Orange, Red, Black (worst quality).
 
 You can switch between two arrangements of the electrodes ('emocap' & 'emotiv') by tapping onto the image of the map.
-
-### Event Related Potential (ERP) 
-[[Images/Applications/DataCollector/erp.png]]
-
-For the purpose of possessing ERPs readings the is a pair of images appearing on the screen randomly (here circle & cross). The subject will be asked to either look out for the chosen image or tap onto the preselected image in which case the 'correct answer' counter on the right will increase.
 
 ### Save & Quit
 [[Images/Applications/DataCollector/SQ.png]]
