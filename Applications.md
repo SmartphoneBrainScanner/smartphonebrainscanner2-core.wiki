@@ -1,1 +1,1 @@
-Smartphonebrainscanner2 is split into core and apps repositories. The default apps live [here](https://github.com/h0pbeat/smartphonebrainscanner2-apps).
+Smartphonebrainscanner2 is split into core and apps repositories. The default apps live [here](https://github.com/SmartphoneBrainScanner/smartphonebrainscanner2-apps).
