@@ -18,7 +18,7 @@ Copy the .raw and .meta files from your EEG recording device to your computer an
 
 ## Python
 
-Raw EEG recording and .meta file can be combined into [.txt](https://github.com/SmartphoneBrainScanner/smartphonebrainscanner2-core/wiki/Data-Handling#txt-file) space-separated file using python script. For this you will need the decodeData.py file from 'scripts/python' directory in the core package that you have downloaded from GitHub.
+Raw EEG recording and .meta file can be combined into [.txt](https://github.com/SmartphoneBrainScanner/smartphonebrainscanner2-core/wiki/Data-Handling#txt-file) space-separated file using python script. For this you will need the decodeData.py file from 'python' folder in the scripts that you have downloaded from GitHub.
 
 ####Windows
   * Install [python inerpreter](http://www.python.org/getit/) version 2.7.5 (note that using version 3.3.4 may fail to execute decodeData script) (by default in location: C:\Python27)
