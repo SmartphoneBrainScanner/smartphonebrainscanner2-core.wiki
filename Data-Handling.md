@@ -12,7 +12,7 @@ After the recording of EEG data is completed, you should be able to find two abo
 (for developers: [Set files location](https://github.com/SmartphoneBrainScanner/smartphonebrainscanner2-core/wiki/Data-Handling#set-files-location))
 
 #### Files handling
-To convert these files into other convenient formats go to [core repository](https://github.com/SmartphoneBrainScanner/smartphonebrainscanner2-Scripts) on GitHub and download the the whole repository by clicking "Download ZIP" button on the right. There you will find both Matlab and Python scripts to help you handle the data.
+To convert these files into other convenient formats go to [git repository](https://github.com/SmartphoneBrainScanner/smartphonebrainscanner2-Scripts) on GitHub and download the the whole repository by clicking "Download ZIP" button on the right. There you will find both Matlab and Python scripts to help you handle the data.
 
 Copy the .raw and .meta files from your EEG recording device to your computer and you are ready to start converting.
 
