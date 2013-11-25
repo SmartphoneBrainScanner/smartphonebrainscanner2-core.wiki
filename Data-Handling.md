@@ -28,7 +28,7 @@ Raw EEG recording and .meta file can be combined into [.txt](https://github.com/
 
 in the Command Prompt type:
 
-    python decodeData.py /path/to/raw/file.raw
+    python /path/to/decodeData.py /path/to/raw/file.raw
 
     
 ####LINUX 
