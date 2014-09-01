@@ -16,7 +16,7 @@ Once you have Qt Creator installed, create a new Qt Quick Project. Choose Built-
 
 To add required SBS2 files to the project, open the .pro file of your project (e.g. sbs2-HelloWorld.pro) and add
 
-    include(../../smartphonebrainscanner2-core/src/sbs2.pri)
+    include(../smartphonebrainscanner2-core/src/sbs2.pri)
 
 If your core and apps repositories are not on the same levels, modify the above path so it points to sbs2.pri file from the core repository. You can use absolute paths. 
 
