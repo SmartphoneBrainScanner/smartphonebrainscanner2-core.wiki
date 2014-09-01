@@ -2,7 +2,7 @@ This tutorial is a step-by-step reference for building a basic SmartphoneBrainSc
 
 ## Getting the code
 
-Default applications for SBS2 ([Hello World](https://github.com/SmartphoneBrainScanner/smartphonebrainscanner2-HelloWorld), [EEG Viewer](https://github.com/SmartphoneBrainScanner/smartphonebrainscanner2-EEGViewer), [Data Collector] (https://github.com/SmartphoneBrainScanner/smartphonebrainscanner2-DataCollector)) can be found in a [Github Repository](https://github.com/SmartphoneBrainScanner). Each application needs [core](https://github.com/SmartphoneBrainScanner/smartphonebrainscanner2-core) which by default should be cloned into the same directory. If you clone them in different places, remember to fix the include paths manually.
+Default applications for SBS2 ([Hello World](https://github.com/SmartphoneBrainScanner/smartphonebrainscanner2-HelloWorld), [EEG Viewer](https://github.com/SmartphoneBrainScanner/smartphonebrainscanner2-EEGViewer), [Data Collector] (https://github.com/SmartphoneBrainScanner/smartphonebrainscanner2-DataCollector)) can be found in a [Github Repository](https://github.com/SmartphoneBrainScanner). Each application needs [core](https://github.com/SmartphoneBrainScanner/smartphonebrainscanner2-core) which by default should be cloned into the same directory as the applications. If you clone them in different places, remember to fix the include paths manually.
 
 ## Setting up the project
 
