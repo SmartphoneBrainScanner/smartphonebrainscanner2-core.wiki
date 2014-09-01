@@ -1,4 +1,4 @@
-This tutorial is a step-by-step reference for building a basic SmartphoneBrainScanner2 application. The application will display a raw value from a single channel, by default using Emotiv EEG headset. 
+This tutorial is a step-by-step reference for building a basic SmartphoneBrainScanner2 application. The application will display a raw value from a single channel, by default using Emotiv EPOC headset. 
 
 ## Getting the code
 
