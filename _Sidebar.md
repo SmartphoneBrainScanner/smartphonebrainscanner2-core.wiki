@@ -12,6 +12,7 @@
   * [[Samsung Galaxy Note (Android)]]
   * [[Nokia N900 (Maemo 5)]]
   * [[Acer Iconia Tab A500 (Android)]]
+  * [[Building custom kernel]]
 * [[Applications]]
  * [[Hello World]]
  * [[EEG Viewer]]
