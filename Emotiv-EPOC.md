@@ -14,6 +14,14 @@ You will need binary decryptor library for every platform you are going to use. 
 
      libsbs2emotivdecryptor_platform.a
 
+Examples: 
+
+     libsbs2emotivdecryptor_android.a
+     libsbs2emotivdecryptor_linux-g++-64.a
+     libsbs2emotivdecryptor_macx.a
+
+## Manual configuration for library 
+
 Once you have the file or files for all platforms you are planning to use, you will need to:
 
 * Change in your project .pro file from `include(/path/to/smartphonebrainscanner2/core/src/sbs2.pri)` to `include(/path/to/smartphonebrainscanner2-core/src/sbs2_binary_decryptor.pri)`
@@ -22,3 +30,13 @@ Once you have the file or files for all platforms you are planning to use, you w
  * Choose 'External library' 
  * Select your .a decryptor file and chose for which platform it should be used 
   * This will add proper directives to your project .pro file and when compiled, the application will use proper decryption module
+
+## Automatic inclusion of library
+
+The following scheme should work in the future:
+
+If the libraries are included in a `decryptor_libraries` directory on the same level as then the decryptor version will be automatically included.
+
+    smartphonebrainscanner2-core/
+    decryptor_libraries/libsbs2emotivdecryptor_linux-g++-64.a
+
