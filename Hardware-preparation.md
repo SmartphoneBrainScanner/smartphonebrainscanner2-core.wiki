@@ -1,0 +1,1 @@
+[Hardware preparation manual](files/Rewiring_manual_Step-by-step.pdf "Hardware preparation manual PDF")
