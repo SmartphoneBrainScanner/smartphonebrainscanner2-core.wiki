@@ -1,5 +1,6 @@
 * [[Home]]
 * [[Getting Started]]
+* [[Hardware preparation]]
 * [[Tutorial]]
 * [[Architecture]]
  * [[Filtering]]
